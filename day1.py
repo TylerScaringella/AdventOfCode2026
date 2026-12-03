@@ -32,3 +32,4 @@ for i in range(len(buckets)):
 
 second_result = reduce(lambda res, cur: res * cur, bottom_three)
 print('Part 2', second_result)
+
